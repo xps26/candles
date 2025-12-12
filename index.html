@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Candles</title>
+    </head>
+    <body>
+        <h2>Yuppiii....!!! :D</h2>
+        <div id="container"></div>
+
+        <script>
+            const canvas = document.createElement("canvas");
+            canvas.width = 400;
+            canvas.height = 400;
+            
+            canvas.style = `box-shadow : 0px 0px 10px 2px black;`;
+
+            document.getElementById("container").appendChild(canvas);
+            
+            const ctx = canvas.getContext("2d");
+            
+            bar(100,200,50,150,ctx);
+
+            function bar(o,h,l,c,ctx){
+                ctx.beginPath();
+                ctx.moveTo(200,200);
+                ctx.lineTo(200+20, 200);
+                ctx.lineTo(200+20, 200+c-o);
+                ctx.lineTo(200, 200+c-o);
+                ctx.lineTo(200, 200);
+                
+                ctx.stroke();
+            }
+
+
+        </script>
+    </body>
+</html>
